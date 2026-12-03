@@ -1,1 +1,10 @@
 ruff==0.16.8
+fastapi==0.115.12
+uvicorn==0.34.2
+pydantic==2.11.4
+requests>=2,<3
+pytest
+ruff
+requests==2.34.2
+pytest==9.2.0
+ruff==0.16.8

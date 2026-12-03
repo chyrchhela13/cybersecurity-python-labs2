@@ -226,3 +226,22 @@ labs/lab01/data/
 __pycache__/
 .ruff_cache/
 !labs/lab02/password_stats.json
+
+# Середовище лабораторної №3
+.venv-lab03/
+
+# Початковий JSON потрібно зберігати в Git
+!labs/lab03/data/seed.json
+
+# Робочу базу даних у Git не додаємо
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
+
+.DS_Store
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv-lab03/
